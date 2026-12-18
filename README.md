@@ -1,15 +1,3 @@
----
-title: BEACON FORECAST
-emoji: 📈
-colorFrom: yellow
-colorTo: gray
-sdk: streamlit
-sdk_version: "1.38.0"
-python_version: "3.10"
-app_file: app.py
-pinned: false
----
-
 # Beacon Forecast
 
 Forecasts synthetic SKU demand and retrains a Ridge model when forecast error drift is detected.
